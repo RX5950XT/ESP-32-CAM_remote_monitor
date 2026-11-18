@@ -188,4 +188,4 @@ uv run --no-project --with mcp==2.3.0 test/check_mcp_sdk.py
 
 Host checks 需 `g++`，以真實 C++ 搭配硬體替身驗證 Telegram／MCP 對齊、保存及錯誤處理；官方 SDK 測試驗證 8 工具與完整圖片往返。Windows 可在 WSL 執行 host checks，目前 SDK 測試使用 `Ubuntu-24.04`。
 
-這些測試不代表實機畫質或真人辨識準度已驗證。模組說明、Windows 驗證方式及既有實機證據見 [`CONTEXT.md`](CONTEXT.md)，專案規範見 [`AGENTS.md`](AGENTS.md)。
+這些測試不代表實機畫質或真人辨識準度已驗證。模組說明及既有實機證據見 [`tasks/todo.md`](tasks/todo.md)，專案規範見 [`AGENTS.md`](AGENTS.md)。

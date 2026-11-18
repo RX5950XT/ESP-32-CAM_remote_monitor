@@ -1,6 +1,6 @@
 # AGENTS.md — ESP32-CAM Remote Monitor
 
-本檔為 canonical 專案規範；`CLAUDE.md` 僅作相容入口。接手時先讀 `CONTEXT.md`。
+本檔為 canonical 專案規範；`CLAUDE.md` 僅作相容入口。接手時先讀 `tasks/todo.md`。
 
 ## 語言
 
@@ -14,9 +14,9 @@
 
 ## 工作流
 
-1. 讀 `CONTEXT.md` → 再改碼  
+1. 讀 `tasks/todo.md` → 再改碼  
 2. 改動最小化；修完自行編譯驗證  
-3. 更新 `CONTEXT.md`；規範正文僅維護在 `AGENTS.md`
+3. 更新 `tasks/todo.md`（≤100 行）；規範正文僅維護在 `AGENTS.md`
 4. 不提交 `src/config.h`（含 secrets）
 
 ## 建置
